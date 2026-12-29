@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://esantoluwase.github.io/esantoluwase-portfolio/sitemap.xml
